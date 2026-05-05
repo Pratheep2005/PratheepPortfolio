@@ -8,17 +8,21 @@ export default function Contact() {
         </div>
 
         <div className="contact-grid">
-          <a className="contact-item" href="mailto:mervinmervin@gmail.com">
+          <a className="contact-item" href="https://mailto:mervinmervin@gmail.com">
+            <img src="./email.png" alt="" className="logo"/>
             <span>Email</span>
-            mervinmervin0660@gmail.com
           </a>
           <a className="contact-item" href="https://github.com/mervin-06/" target="_blank" rel="noreferrer">
+            <img src="./github.png" alt="" className="logo"/>
             <span>GitHub</span>
-           github.com/mervin-06
           </a>
           <a className="contact-item" href="https://linkedin.com/in/mervin" target="_blank" rel="noreferrer">
+            <img src="./linkedin.png" alt="" className="logo"/>
             <span>LinkedIn</span>
-            linkedin.com/in/mervin
+          </a>
+          <a className="contact-item" href="https://wa.me/919840263365" target="_blank" rel="noreferrer">
+            <img src="./whatsapp.png" alt="" className="logo"/>
+            <span> WhatsApp </span>
           </a>
         </div>
       </div>
