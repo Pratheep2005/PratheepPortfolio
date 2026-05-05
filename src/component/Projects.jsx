@@ -2,30 +2,30 @@ export default function Projects() {
   const projects = [
     {
       title: "Searching Visualizer",
-      description: "Interactive visual tool for understanding search algorithms through clean step-by-step animation.",
-      stack: "HTML, CSS, JavaScript",
+      description: "Built an interactive tool using React to visualize Linear and Binary Search algorithms with step-by-step execution.",
+      stack: "React",
       link: "https://searching-visualizer-psi.vercel.app/",
       type: "Algorithm UI",
-      photo:"./searching.png",
-      git:"https://github.com/mervin-06/searching_visualizer"
+      photo: "./searching.png",
+      git: "https://github.com/mervin-06/searching_visualizer"
     },
     {
       title: "Resume Builder",
-      description: "Dynamic resume generator with structured input, reusable sections, and export-ready layouts.",
-      stack: "React, Node.js",
+      description: "Developed a React-based resume builder with structured input handling and real-time preview of resume sections.",
+      stack: "React",
       link: "https://resume-builder-project-theta.vercel.app/",
       type: "Productivity App",
-      photo:"./resume.png",
-      git:"https://github.com/mervin-06/Resume_Builder_Project"
+      photo: "./resume.png",
+      git: "https://github.com/mervin-06/Resume_Builder_Project"
     },
     {
       title: "Expense Tracker",
-      description: "MERN finance app with JWT authentication, protected routes, and persistent expense analytics.",
-      stack: "MongoDB, Express, React, Node.js, JWT",
+      description: "Built a full-stack expense tracking application using React (TypeScript), Node.js, and MongoDB with JWT-based authentication, protected routes, and user-specific data management.",
+      stack: "React (TypeScript), Node.js, MongoDB, JWT",
       link: "https://money-expense-frontend.vercel.app/",
-      type: "MERN App",
-      photo:"./money.png",
-      git:"https://github.com/mervin-06/money-expense-tracker"
+      type: "Full-Stack App",
+      photo: "./money.png",
+      git: "https://github.com/mervin-06/money-expense-tracker"
     },
   ]
 
@@ -58,12 +58,12 @@ export default function Projects() {
               >
                 Live Demo
               </a>
-              <a href={project.git} 
-              target={project.git ? "_blank" : undefined}
-              rel={project.link ? "noreferrer" : undefined}
-              className="text-link">GitHub</a>
+              <a href={project.git}
+                target={project.git ? "_blank" : undefined}
+                rel={project.link ? "noreferrer" : undefined}
+                className="text-link">GitHub</a>
             </div>
-          </article> 
+          </article>
         ))}
       </div>
     </section>

@@ -10,26 +10,28 @@ export default function Hero() {
             <div className="hero-copy">
                 <div className="availability">
                     <span></span>
-                    Available for full-stack roles
+                    Available for Software Engineering roles
+                    
                 </div>
 
-                <p className="eyebrow">Backend focused full-stack engineer</p>
-                <h1>Hi, I&apos;m Mervin.</h1>
+                <p className="eyebrow">Full-Stack Developer (Backend-Focused)</p>
 
-                <h2>MERN Stack Developer (Junior) </h2>
+                <h1>Hi, I'm Mervin.</h1>
+
+                <h2>I build scalable backend systems and modern web applications.</h2>
 
                 <p>
-                    I build secure and scalable web applications with strong backend architecture and clean, functional user interfaces.
+                    Full-stack developer focused on backend engineering using Go and Node.js,
+                    with frontend experience in React and TypeScript.
                 </p>
 
                 <p>
-                    Focused on backend systems, API design, and real-world application structure — while growing into a complete full-stack engineer.
+                    I design secure APIs, authentication systems, and structured applications
+                    with clean architecture and real-world usability in mind.
                 </p>
 
                 <p>
-                    Full-Stack Developer | Backend-Focused Engineer
-                    60+ DSA Problems Solved
-                    MERN Stack | Go Backend Enthusiast
+                    60+ DSA problems solved • MERN Stack • Exploring Go for backend systems
                 </p>
 
                 <div className="btns" aria-label="Primary actions">

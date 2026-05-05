@@ -3,6 +3,7 @@ import About from "./component/About.jsx"
 import Skills from "./component/Skills.jsx"
 import Projects from "./component/Projects.jsx"
 import Contact from "./component/Contact.jsx"
+import Learning from "./component/Learning.jsx"
 
 function App() {
   return (
@@ -17,15 +18,16 @@ function App() {
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
+          <a href="#learning">Learning</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
-
       <main className="portfolio-shell">
         <Hero />
+        <Projects />
+        <Learning/>
         <About />
         <Skills />
-        <Projects />
         <Contact />
       </main>
     </div>
