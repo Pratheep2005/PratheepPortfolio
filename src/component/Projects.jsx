@@ -58,7 +58,10 @@ export default function Projects() {
               >
                 Live Demo
               </a>
-              <a href={project.git} className="text-link">GitHub</a>
+              <a href={project.git} 
+              target={project.git ? "_blank" : undefined}
+              rel={project.link ? "noreferrer" : undefined}
+              className="text-link">GitHub</a>
             </div>
           </article> 
         ))}

@@ -34,7 +34,7 @@ export default function Hero() {
 
                 <div className="btns" aria-label="Primary actions">
                     <a className="btn primary" href="#projects">View Projects</a>
-                    <a className="btn secondary" href="/resume.pdf" download>Download Resume</a>
+                    <a className="btn secondary" href="./MervinResume.pdf" download>Download Resume</a>
                 </div>
 
                 <div className="hero-stats" aria-label="Development strengths">
