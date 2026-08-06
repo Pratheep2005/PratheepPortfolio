@@ -10,7 +10,7 @@ function App() {
     <div className="site-bg">
       <header className="top-nav">
         <a className="brand" href="#home" aria-label="Mervin home">
-          <span>M</span>
+          <span>M </span>
           Mervin
         </a>
 
