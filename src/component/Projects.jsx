@@ -30,7 +30,7 @@ export default function Projects() {
   ]
 
   return (
-    <section className="section" id="projects">
+    <section className="section projects-section" id="projects" data-reveal>
       <div className="section-heading">
         <p className="eyebrow">Projects</p>
         <h2>Selected work built with clarity and scale in mind.</h2>
@@ -43,25 +43,31 @@ export default function Projects() {
               <img src={project.photo} alt={`${project.title} preview`} />
               <span>{project.type}</span>
             </div>
-            <div>
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-            </div>
-            <p className="stack">{project.stack}</p>
-            <div className="card-actions">
-              <a
-                href={project.link || "#"}
-                className={project.link ? "text-link" : "text-link disabled"}
-                target={project.link ? "_blank" : undefined}
-                rel={project.link ? "noreferrer" : undefined}
-                aria-disabled={!project.link}
-              >
-                Live Demo
-              </a>
-              <a href={project.git}
-                target={project.git ? "_blank" : undefined}
-                rel={project.link ? "noreferrer" : undefined}
-                className="text-link">GitHub</a>
+            <div className="project-content">
+              <div className="project-copy">
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+              </div>
+              <div className="stack" aria-label={`${project.title} technologies`}>
+                {project.stack.split(",").map((technology) => (
+                  <span className="pill" key={`${project.title}-${technology.trim()}`}>{technology.trim()}</span>
+                ))}
+              </div>
+              <div className="card-actions">
+                <a
+                  href={project.link || "#"}
+                  className={project.link ? "text-link" : "text-link disabled"}
+                  target={project.link ? "_blank" : undefined}
+                  rel={project.link ? "noreferrer" : undefined}
+                  aria-disabled={!project.link}
+                >
+                  Live demo <span aria-hidden="true">↗</span>
+                </a>
+                <a href={project.git}
+                  target={project.git ? "_blank" : undefined}
+                  rel={project.link ? "noreferrer" : undefined}
+                  className="text-link">Source <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </article>
         ))}

@@ -15,7 +15,7 @@ export default function Learning() {
     ];
 
     return (
-        <section className="section learning-section" id="learning">
+        <section className="section learning-section" id="learning" data-reveal>
             <div className="section-heading">
                 <p className="eyebrow">Learning</p>
                 <h2>Currently exploring and improving</h2>

@@ -7,7 +7,7 @@ export default function About() {
     ]
 
     return (
-        <section className="section about-section" id="about">
+        <section className="section about-section" id="about" data-reveal>
             <div className="section-heading">
                 <p className="eyebrow">About</p>
                 <h2>Full-Stack Developer focused on backend systems and scalable applications.</h2>
@@ -31,6 +31,11 @@ export default function About() {
                         ))}
                     </ul>
                 </div>
+            </div>
+            <div className="journey" aria-label="Engineering approach">
+                <div><span>01</span><strong>Design the system</strong><p>Start with clear data flow, interfaces, and practical constraints.</p></div>
+                <div><span>02</span><strong>Build the foundations</strong><p>Focus on secure APIs, authentication, and maintainable backend structure.</p></div>
+                <div><span>03</span><strong>Refine the experience</strong><p>Connect reliable services to clean, purposeful user interfaces.</p></div>
             </div>
         </section>
     )
