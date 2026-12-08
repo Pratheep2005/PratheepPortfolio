@@ -30,8 +30,8 @@ function App() {
     <div className="site-bg">
       <header className="top-nav">
         <a className="brand" href="#home" aria-label="Mervin home">
-          <span>M </span>
-          Mervin
+          <span> </span>
+         Arockia Pratheep 
         </a>
 
         <button className="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>
@@ -54,13 +54,13 @@ function App() {
       <footer className="site-footer portfolio-shell">
         <a className="brand" href="#home" aria-label="Mervin home">
           <span>M</span>
-          Mervin
+          Arockia Pratheep K
         </a>
         <nav aria-label="Social and contact links">
-          <a href="mailto:mervinmervin@gmail.com">Email</a>
-          <a href="https://github.com/mervin-06/" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/mervin" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://wa.me/919840263365" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="mailto:pratheepk2005@gmail.com">Email</a>
+          <a href="https://github.com/Pratheep2005/" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/arockia-pratheep-1b4b96309/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://wa.me/9163847336705" target="_blank" rel="noreferrer">WhatsApp</a>
         </nav>
       </footer>
     </div>

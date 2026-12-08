@@ -1,23 +1,21 @@
 export default function Hero() {
   const highlights = [
-    { value: "Backend", label: "Auth, APIs, database design" },
-    { value: "Full-stack", label: "React interfaces with secure services" },
-    { value: "MERN", label: "Production-minded app architecture" },
+    { value: "Front - End", label: "React interfaces with secure services" },
   ]
 
   return (
     <section className="hero" id="home" data-reveal>
       <div className="hero-copy">
         <div className="availability"><span></span>Available for Software Engineering roles</div>
-        <p className="eyebrow">Full-Stack Developer · Backend-focused</p>
-        <h1>Hi, I&apos;m <span>Mervin.</span></h1>
-        <h2>I build scalable backend systems and modern web applications.</h2>
-        <p>Full-stack developer focused on backend engineering using Go and Node.js, with frontend experience in React and TypeScript.</p>
-        <p>I design secure APIs, authentication systems, and structured applications with clean architecture and real-world usability in mind.</p>
-        <p>60+ DSA problems solved &bull; MERN Stack &bull; Exploring Go for backend systems</p>
+        <p className="eyebrow">Front-End Developer </p>
+        <h1>Hi, I&apos;m <span>Arockia Pratheep.</span></h1>
+        <h2>I build modern web applications and scalable software solutions.</h2>
+        <p>Computer Science Engineering graduate focused on frontend development using React.js, with experience in building responsive, interactive, and user-friendly web applications.</p>
+        <p>I enjoy solving real-world problems through clean code, efficient application design, and modern web technologies, while continuously strengthening my software development skills.</p>
+        <p>• React.js Development • Frontend Engineering</p>
         <div className="btns" aria-label="Primary actions">
           <a className="btn primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-          <a className="btn secondary" href="/MervinResume.pdf" download>Download résumé</a>
+          <a className="btn secondary" href="/Pratheep.pdf" download>Download resume</a>
         </div>
         <div className="hero-stats" aria-label="Development strengths">
           {highlights.map((item) => <div className="stat-card" key={item.value}><strong>{item.value}</strong><span>{item.label}</span></div>)}

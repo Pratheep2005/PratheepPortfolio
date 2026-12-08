@@ -1,10 +1,10 @@
 export default function Skills() {
     const skillGroups = [ 
-        { title: "Frontend", description: "Clean interfaces and layouts", skills: ['HTML','CSS','JS',"React js","React Ts"] },
-        { title: "Backend", description: "APIs, routing, and services", skills: ["Node.js", "Express","Go"] },
-        { title: "Database", description: "Data persistence and modeling", skills: ["MongoDB","MySql"] },
+        { title: "Frontend", description: "Responsive interfaces and modern UI development", skills: ["React.js" , "JavaScript" ,"Tailwind CSS ", "HTML5" ," CSS3"] },
+        { title: "Backend", description: "Server-side development and application logic", skills: ["Node.js"] },
+        { title: "Database", description: "Data persistence and modeling", skills: ["MongoDB"] },
         { title: "DevOps", description: "Deployment-aware application delivery", skills: ["Vercel", "Environment Config"] },
-        { title: "Tools", description: "Daily development workflow", skills: ["Git", "Postman", "VS Code"] },
+        { title: "Tools", description: "Development, testing, and deployment workflow", skills: ["Git", "Postman", "VS Code",] },
     ]
 
     return (

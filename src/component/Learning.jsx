@@ -1,16 +1,12 @@
 export default function Learning() {
     const learning = [
         {
-            title: "Backend systems in Go",
-            detail: "Building reliable APIs, services, and backend foundations.",
+            title: "Advanced React Development",
+            detail: "Exploring advanced React concepts, reusable components, and frontend optimization.",
         },
         {
-            title: "System design basics",
-            detail: "Improving architecture decisions, scalability, and tradeoff thinking.",
-        },
-        {
-            title: "Data Structures & Algorithms",
-            detail: "Practicing problem solving with cleaner logic and stronger fundamentals.",
+            title: "Backend Development",
+            detail: "Strengthening Node.js skills and exploring Go for building efficient backend services.",
         },
     ];
 
@@ -18,7 +14,7 @@ export default function Learning() {
         <section className="section learning-section" id="learning" data-reveal>
             <div className="section-heading">
                 <p className="eyebrow">Learning</p>
-                <h2>Currently exploring and improving</h2>
+                <h2>Continuously learning and improving</h2>
             </div>
 
             <div className="learning-grid">

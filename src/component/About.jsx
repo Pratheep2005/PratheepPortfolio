@@ -1,25 +1,22 @@
 export default function About() {
     const strengths = [
-        "JWT authentication & secure APIs",
-        "REST API design & backend architecture",
+        "Building responsive web applications using React.js",
+        "JavaScript & modern frontend developmen",
         "MongoDB data modeling",
-        "React (TypeScript) UI development",
+        "Problem-solving & writing clean, maintainable code",
     ]
 
     return (
         <section className="section about-section" id="about" data-reveal>
             <div className="section-heading">
                 <p className="eyebrow">About</p>
-                <h2>Full-Stack Developer focused on backend systems and scalable applications.</h2>
+                <h2>Computer Science Engineering Graduate focused on backend systems and modern web applications.</h2>
             </div>
 
             <div className="about-layout">
                 <div className="about-card">
                     <p>
-                        I’m a full-stack developer with a strong focus on backend engineering, building secure APIs, authentication systems, and scalable web applications.
-                        I work with Node.js, Go, and MongoDB on the backend, and React with TypeScript on the frontend to create clean and functional user interfaces.
-                        I have solved 60+ Data Structures and Algorithms problems to strengthen my problem-solving skills and approach to building efficient systems.
-                        I focus on writing maintainable code and continuously improving my understanding of real-world application architecture.
+                       I’m a Computer Science Engineering graduate with a strong interest in backend engineering and full-stack development. I have hands-on experience building web applications using Node.js, Go, and MongoDB on the backend, along with React and TypeScript on the frontend. I have solved 60+ Data Structures and Algorithms problems, strengthening my problem-solving and logical thinking skills. I focus on writing clean, maintainable code, developing efficient applications, and continuously improving my understanding of real-world software architecture.
                     </p>
                 </div>
 
@@ -33,9 +30,9 @@ export default function About() {
                 </div>
             </div>
             <div className="journey" aria-label="Engineering approach">
-                <div><span>01</span><strong>Design the system</strong><p>Start with clear data flow, interfaces, and practical constraints.</p></div>
-                <div><span>02</span><strong>Build the foundations</strong><p>Focus on secure APIs, authentication, and maintainable backend structure.</p></div>
-                <div><span>03</span><strong>Refine the experience</strong><p>Connect reliable services to clean, purposeful user interfaces.</p></div>
+                <div><span>01</span><strong>Understand the problem</strong><p>Analyze requirements, define clear objectives, and plan practical solutions.</p></div>
+                <div><span>02</span><strong>Develop the solution</strong><p>Build functional web applications using modern technologies and maintainable code.</p></div>
+                <div><span>03</span><strong>Improve and deliver</strong><p>Refine application performance, enhance user experience, and deliver reliable solutions.</p></div>
             </div>
         </section>
     )
